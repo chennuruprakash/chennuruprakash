@@ -6,7 +6,11 @@ I’m a Senior Technical Support Specialist at OpenText. I help enterprise teams
 
 [LinkedIn](https://www.linkedin.com/in/jaya-prakash-c-11780b233/) · [Credly](https://www.credly.com/users/chennuru-jaya-prakash/badges/credly)
 
-I also helped deploy AI-assisted ticket automation used by my support team. My [independent ticket triage demo](https://github.com/chennuruprakash/iam-automation-scripts/tree/main/ticket-triage) uses synthetic examples to show when a model should defer to a support engineer.
+I built, tested and deployed Microsoft Copilot Studio agents for IAM support. I configured knowledge sources, prompts and permissions and used Power Automate to integrate ticket workflows. The agents assisted with log analysis, troubleshooting, customer replies, root cause reports and closure summaries.
+
+[Explore a fictional Copilot support case](https://github.com/chennuruprakash/iam-automation-scripts/tree/main/copilot-support) to see how an engineer can check the evidence before approving a draft.
+
+ My [independent ticket triage demo](https://github.com/chennuruprakash/iam-automation-scripts/tree/main/ticket-triage) uses synthetic examples to show when a model should defer to a support engineer.
 
 ## Explore my IAM portfolio
 
