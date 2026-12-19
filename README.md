@@ -6,6 +6,8 @@ I’m a Senior Technical Support Specialist at OpenText. I help enterprise teams
 
 [LinkedIn](https://www.linkedin.com/in/jaya-prakash-c-11780b233/) · [Credly](https://www.credly.com/users/chennuru-jaya-prakash/badges/credly)
 
+I also helped deploy AI-assisted ticket automation used by my support team. My [independent ticket triage demo](https://github.com/chennuruprakash/iam-automation-scripts/tree/main/ticket-triage) uses synthetic examples to show when a model should defer to a support engineer.
+
 ## Explore my IAM portfolio
 
 | Project | What you can try |
